@@ -1,0 +1,19 @@
+{
+  "name": "cop-adam-short",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rick's Clips tarzi 3B cel-shaded cop adam YouTube Shorts uretim motoru ve agent skilli (%100 ucretsiz, kodla uretim).",
+  "scripts": {
+    "new-short": "node .agents/skills/cop-adam-short/scripts/new-short.mjs",
+    "tts": "node .agents/skills/cop-adam-short/scripts/tts.mjs",
+    "synth-audio": "node .agents/skills/cop-adam-short/scripts/audio-synth.mjs",
+    "master": "node .agents/skills/cop-adam-short/scripts/master.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.9.33"
+  }
+}
