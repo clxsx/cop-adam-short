@@ -60,5 +60,10 @@ node .agents/skills/cop-adam-short/scripts/tts.mjs \
 ## Referans Videolar
 Depo başka kanalların videolarını içermez. Taklit etmek istediğin tarzdan 2–3 Short'u `referans/` klasörüne koy ve ajana önce "bunları izle, tarzı çöz" de; sonra skill'le kendi konunu ver. Tarzı al, hikâyeyi ve dünyayı kendin kur.
 
+## Lisans
+Depodaki kod ve skill [MIT lisansı](LICENSE) altındadır: kopyalayabilir, değiştirebilir, kendi tarzına uyarlayabilir ve ticari işlerde kullanabilirsin. Tek şart, kodu (ya da büyük bir bölümünü) yeniden dağıtırken `LICENSE` dosyasındaki telif ve izin metnini korumandır.
+
+Bu motorla ürettiğin videolar senindir; reklam geliri dahil ticari olarak yayımlayabilirsin. Videoda ya da açıklamada kaynak göstermek zorunlu değildir.
+
 ## Yazı tipi
-`engine/fonts/NotoSans-Black.ttf` — SIL Open Font License 1.1 (`engine/fonts/OFL.txt`).
+`engine/fonts/NotoSans-Black.ttf` — SIL Open Font License 1.1 (`engine/fonts/OFL.txt`). Yazı tipi MIT kapsamında değildir, kendi lisansıyla dağıtılır.
